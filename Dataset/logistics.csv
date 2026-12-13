@@ -1,0 +1,6 @@
+﻿Order_ID,Distance,Delivery_Time,Shipping_Cost,Delay
+101,10,2,100,No
+102,20,3,150,No
+103,30,5,200,Yes
+104,40,6,250,Yes
+105,50,7,300,Yes

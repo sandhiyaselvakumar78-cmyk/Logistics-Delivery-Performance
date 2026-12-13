@@ -1,0 +1,29 @@
+# Logistics Delivery Performance Analysis
+
+## 1. Project Aim
+To analyze logistics shipment data and identify delivery delays, transportation costs, and delivery performance using Excel, SQL, Python, and Power BI.
+
+## 2. Users
+- Logistics Manager
+- Delivery Manager
+- Data Analyst
+
+## 3. KPIs
+- On-Time Delivery Rate
+- Delay Rate
+- Average Delivery Time
+- Cost per Shipment
+- Fleet Utilization
+
+## 4. Constraints
+- Limited dataset
+- Missing values
+- Limited project time
+- No real-time GPS tracking
+
+## 5. Expected Outcomes
+- Clean shipment dataset
+- Delivery delay analysis
+- Cost analysis
+- Power BI dashboard
+- Final project report
